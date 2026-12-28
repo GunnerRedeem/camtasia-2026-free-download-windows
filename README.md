@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_camtasia-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Camtasia 2026 is TechSmith's Windows screen recorder and video editor, version 26.0.0. The same program does both jobs: it captures the screen, a webcam and the system audio as separate tracks, then drops them on a multi-track timeline where the recording, the cursor, the music and the captions stay editable afterwards.
@@ -27,7 +27,7 @@ It is a paid product: a perpetual licence for the editor plus a maintenance plan
 ![Camtasia editor with a video preview, caption text and a language selection dropdown](screenshots/camtasia-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_camtasia-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -131,7 +131,7 @@ Trademarks. All product names, logos, and brands referenced in this repository a
 No warranty. This build is provided on an "as is" basis, without warranty of any kind, express or implied.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_camtasia-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
