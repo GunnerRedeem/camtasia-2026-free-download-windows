@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Camtasia 2026 logo" width="96"></p>
 <h1 align="center">Camtasia 2026</h1>
 <p align="center">Screen recorder and timeline video editor for Windows with AI text-based editing, background removal and captions</p>
-<p align="center"><b>Camtasia 2026 26.0.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Camtasia 2026 26.0.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL-3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-26.0.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,33 +22,34 @@ It is a paid product: a perpetual licence for the editor plus a maintenance plan
 
 ## Screenshots
 
-![Camtasia timeline with media clips and a cursor effect being dragged onto a recording track](screenshots/camtasia_timeline_effects.png)
+![Camtasia timeline with media clips and a cursor effect being dragged onto a recording track](screenshots/camtasia-2026-2.png)
 
-![Camtasia editor with a video preview, caption text and a language selection dropdown](screenshots/camtasia_text_editing.png)
+![Camtasia editor with a video preview, caption text and a language selection dropdown](screenshots/camtasia-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Screen, camera and audio as separate tracks:** The recorder captures the display, a webcam, system sound and a microphone at once and puts each on its own timeline track, so one element can be swapped or muted later without re-recording.
-
 - **AI text-based editing:** Transcribe a recording, delete the sentences you do not want in the text pane, and the timeline cuts itself. Filler words can be removed in bulk and the transcript doubles as a caption source.
-
 - **Background removal without a green screen:** The webcam layer can be cut away from its background so the presenter sits on top of the screen recording. Edges can be cleaned up per frame when hair or a chair moves.
-
 - **Cursor and click effects:** The cursor is recorded as data, so it can be resized, smoothed, highlighted or repainted, and a click or keystroke can show a symbol, a sound or a zoom target.
-
 - **Captions and translation:** Speech is turned into editable captions that stay linked to the media, and the same text can be translated into other languages and burned in or exported as a subtitle file.
-
 - **Animations, zoom and annotations:** Zoom and pan with keyframes, arrow and shape callouts, blur to hide sensitive fields, and motion graphics from the asset library, all editable on the timeline.
-
 - **Media and asset library:** Templates, lower thirds, intros, music and sound effects ship with the editor, and a scene can be saved as a template and reused across a series.
-
 - **Share and export presets:** Output to MP4 or GIF with presets for YouTube, Vimeo, screens and devices, or send the render straight to a hosting destination after the export finishes.
 
-## How it works
+## What's new in 26.0.0
+
+- **Screen, camera and audio as separate tracks**
+- **AI text-based editing**
+- **Background removal without a green screen**
+- **Cursor and click effects**
+
+## How to install
 
 1. Press the download button on this page and save the installer from the landing page, then sign in with a TechSmith account to activate the licence.
 2. Run the setup and let the wizard install the recorder and the editor. On first launch, pick a theme and a project frame rate; 30 fps is enough for most tutorials.
@@ -130,6 +133,13 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: camtasia 2026 · camtasia 2026 free download · camtasia 2026 full version · camtasia 2026 offline installer · camtasia 2026 windows 11 · camtasia 2026 windows 10 · camtasia 2026 setup · camtasia 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
