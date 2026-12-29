@@ -32,7 +32,6 @@ It is a paid product: a perpetual licence for the editor plus a maintenance plan
 
 ## Features
 
-
 - **Screen, camera and audio as separate tracks:** The recorder captures the display, a webcam, system sound and a microphone at once and puts each on its own timeline track, so one element can be swapped or muted later without re-recording.
 - **AI text-based editing:** Transcribe a recording, delete the sentences you do not want in the text pane, and the timeline cuts itself. Filler words can be removed in bulk and the transcript doubles as a caption source.
 - **Background removal without a green screen:** The webcam layer can be cut away from its background so the presenter sits on top of the screen recording. Edges can be cleaned up per frame when hair or a chair moves.
@@ -121,7 +120,6 @@ Use the download button on this page — it opens the Camtasia 2026 26.0.0 offli
 
 </details>
 
-
 ## Notes
 
 Independent distribution. This repository publishes a standalone package assembled by independent maintainers. It is not an official release from any third-party vendor and is not sponsored, endorsed by, or affiliated with any trademark holder whose product name may be referenced in this documentation.
@@ -133,9 +131,6 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="https://software-expert.cc/download_camtasia-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: camtasia 2026 · camtasia 2026 free download · camtasia 2026 full version · camtasia 2026 offline installer · camtasia 2026 windows 11 · camtasia 2026 windows 10 · camtasia 2026 setup · camtasia 2026 x64*
 
 ## Credits
 
